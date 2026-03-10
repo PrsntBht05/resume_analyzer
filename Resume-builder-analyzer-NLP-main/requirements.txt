@@ -1,0 +1,61 @@
+# --- Core ---
+numpy
+pandas
+scikit-learn
+scipy
+
+# --- Visualization ---
+matplotlib
+seaborn
+plotly
+altair
+pydeck
+wordcloud
+
+# --- NLP & Resume Parsing ---
+spacy
+nltk
+regex
+python-docx
+PyPDF2
+fpdf
+docx2txt
+
+# --- Streamlit + Extensions ---
+streamlit
+streamlit-extras
+streamlit-avatar
+streamlit-card
+streamlit-faker
+streamlit-embedcode
+streamlit-keyup
+streamlit-toggle-switch
+streamlit-vertical-slider
+streamlit-image-coordinates
+
+# --- Web & APIs ---
+requests
+python-dotenv
+validators
+google-generativeai
+google-api-python-client
+google-auth
+google-auth-httplib2
+
+# --- Utility & ML ---
+joblib
+tqdm
+watchdog
+Pillow
+markdown
+markdownlit
+
+# --- Backend (for chatbot / API) ---
+Flask
+Werkzeug
+tenacity
+backoff
+
+# --- spaCy Model ---
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+
